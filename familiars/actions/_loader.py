@@ -2,15 +2,32 @@
 
 The loader users the *GameActionsDC* dataclass to save/load *GameActions* as a pickle file\n
 **!!!WARNING!!! Load pickle files only from trusted sources! Pickle files can contain viruses! !!!WARNING!!!**"""
-from dataclasses import dataclass, field
-import os
+import warnings, os
 import pickle as p
+from dataclasses import dataclass, field
 
 import huggingface_hub as hf
 
 from ._abc import GameAction, GameTrigger
 
 STANDARD_GADC_FILENAME = "actions.bin"
+
+def pickle_not_secure_warning():
+    """Warn the user about pickle viruses"""
+    warnings.warn(
+        "Load pickle files only from trusted sources! Pickle files can contain viruses!",
+        RuntimeWarning,
+        stacklevel=2
+    )
+    warnings.warn(
+        "If you trust the source, you may proceed",
+        RuntimeWarning,
+        stacklevel=2
+    )
+
+    if input("For continue, type YES").lower() != "yes":
+        print("Exiting...")
+        quit(1)
 
 @dataclass(repr=False)
 class GameActionsDC:  # DC - DataClass

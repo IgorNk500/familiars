@@ -14,6 +14,7 @@ from threading import Event
 from ._abc import GameAction, GameTrigger
 from ._named import named_actions
 from ._loader import GameActionsDC as _GameActionsDC
+from ._loader import pickle_not_secure_warning
 
 class GameActions:
     """**GameActions is the main class for managing actions, events and triggers.**
@@ -182,6 +183,8 @@ class GameActions:
     def from_pickle(cls, fp: str) -> GameActions:
         """You can load game actions from pickle file
         **!!!WARNING!!! Load pickle files only from trusted sources! Pickle files can contain viruses! !!!WARNING!!!**"""
+        pickle_not_secure_warning() # Warn the user about pickle viruses
+
         dc = _GameActionsDC.from_pickle(fp)
         return cls(
             dc.mactions,
@@ -192,6 +195,8 @@ class GameActions:
     def from_pretrained(cls, name_or_path: str, *args, **kwargs):
         """You can load game actions from pretrained model on *HuggingFace* or on local computer.
         Model files must contain `actions.bin` pickle file created with `actions.save_pretrained("name_of_your_model")`"""
+        pickle_not_secure_warning() # Warn the user about pickle viruses
+
         dc = _GameActionsDC.from_pretrained(name_or_path, *args, **kwargs)
         return cls(
             dc.mactions,
