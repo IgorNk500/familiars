@@ -21,7 +21,7 @@
 
 ***
 
-### Familiars. Neural AI models for playing some computer games, based on PyTorch and Transformers
+### Familiars. Neural AI models for playing some computer games. Based on PyTorch and Transformers
 ###### *[(Go to changelog)](CHANGELOG.md)*
 
 ## Table of contents
