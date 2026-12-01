@@ -1,6 +1,5 @@
 ##### COMPUTING #####
 
-numpy
 transformers
 torch
 

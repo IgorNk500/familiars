@@ -13,7 +13,7 @@ __all__ = ["FamiliarModel", "FamiliarConfig",
 
 import torch, abc
 import torch.nn as nn
-from numpy import ceil as np_ceil
+from math import ceil
 from transformers import (PreTrainedModel, PreTrainedConfig,
                           ViTConfig, ViTModel)   # Screen Familiar uses ViT
 
@@ -135,7 +135,7 @@ class NormalDataFamiliarModel(FamiliarModel):
         probs = torch.softmax(action_logits, dim=1)  # [1, num_actions]
         action = torch.multinomial(probs, 1).item()  # The number from 0 to num_actions-1
 
-        action = np_ceil(action)
+        action = ceil(action)
 
         # Convert args
         args_norm = args[0].tolist()
