@@ -1,8 +1,22 @@
+##### COMPUTING #####
+
 numpy
 transformers
 torch
 
+#####################
+
+
+##### ACTIONS #####
+
 keyboard>=0.13.5
 mouse>=0.7.1
 
+###################
+
+
+##### GAMEACTIONS DOWNLOAD #####
+
 huggingface_hub
+
+################################

@@ -12,10 +12,8 @@
 	</div>
 	<br/>
 	<br/>
-	<a href="https://github.com/IgorNk500/familiars/actions/workflows/release_build.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/release_build.yml/badge.svg" alt="Build"></a>
-	<a href="https://github.com/IgorNk500/familiars/actions/workflows/pylint.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/pylint.yml/badge.svg" alt="Pylint"></a>
-	<a href="https://github.com/IgorNk500/familiars/actions/workflows/pytest.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/pytest.yml/badge.svg" alt="Pytest"></a>
-	<br/>
+	<a href="https://github.com/IgorNk500/familiars/actions/workflows/release_build.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/release_build.yml/badge.svg" alt="Package build"></a>
+	<a href="https://github.com/IgorNk500/familiars/actions/workflows/pylint.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/pylint.yml/badge.svg" alt="PyLint lint"></a>	<br/>
 	<a href="https://www.python.org/downloads/"><img src="https://img.shields.io/pypi/pyversions/familiars-ai" alt="Supported python versions"></a>
 	<a href="https://github.com/IgorNk500/familiars"><img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="Github repo"></a>
 
@@ -71,6 +69,6 @@ Don't forget to change the config in the `pyproject.toml` file before doing this
 + adds it to the release files,
 + and uploads the release to PyPi.
 
-**Also, project contains pytest and pylint workflows**
+**Also, project contains PyLint lint workflow**
 
 ## If you encounter any errors, please open [issue](https://github.com/IgorNk500/familiars/issues/new "New issue") on GitHub.

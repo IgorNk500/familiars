@@ -1,2 +1,10 @@
+# Develop requirements
+
+## Build backend
+setuptools>=42
+
+## Wheel builder
+wheel
+
+## PyLint
 pylint
-pytest

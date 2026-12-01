@@ -1,5 +1,5 @@
 [build-system]
-    requires = ["setuptools>=42", "wheel"]
+    requires = ["setuptools>=42"]
     build-backend = "setuptools.build_meta"
 
 [project]
@@ -16,9 +16,15 @@ keywords = ["familiars", "ai-familiars", "familiars-ai", "nn-familiars", "famili
     ]
     requires-python = ">=3.10.0"
     classifiers = [
-    "Programming Language :: Python :: 3",
-    "Development Status :: 1 - Planning",
-    "Natural Language :: English"
+        "Programming Language :: Python :: 3",
+        "Development Status :: 2 - Pre-Alpha",
+        "Environment :: GPU :: NVIDIA CUDA",
+        "Intended Audience :: End Users/Desktop",
+        "Intended Audience :: Developers",
+        "Typing :: Typed",
+
+        "Topic :: Games/Entertainment",
+        "Topic :: Scientific/Engineering :: Artificial Intelligence"
     ]
 
     dependencies = [
@@ -32,11 +38,11 @@ keywords = ["familiars", "ai-familiars", "familiars-ai", "nn-familiars", "famili
     ]
 
 [project.urls]
-    Homepage = "https://github.com/IgorNk500/familiars"
+    Homepage      = "https://github.com/IgorNk500/familiars"
     Documentation = "https://github.com/IgorNk500/familiars/wiki"
-    Repository = "https://github.com/IgorNk500/familiars"
-    Issues = "https://github.com/IgorNk500/familiars/issues"
-    Changelog = "https://github.com/IgorNk500/familiars/blob/main/CHANGELOG.md"
+    Repository    = "https://github.com/IgorNk500/familiars"
+    Issues        = "https://github.com/IgorNk500/familiars/issues"
+    Changelog     = "https://github.com/IgorNk500/familiars/blob/main/CHANGELOG.md"
 
 [tool.setuptools.dynamic]
     version = {attr = "familiars.__version__"}
