@@ -15,7 +15,7 @@
 	<a href="https://github.com/IgorNk500/familiars/actions/workflows/release_build.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/release_build.yml/badge.svg" alt="Package build"></a>
 	<a href="https://github.com/IgorNk500/familiars/actions/workflows/pylint.yml"><img src="https://github.com/IgorNk500/familiars/actions/workflows/pylint.yml/badge.svg" alt="PyLint lint"></a>	<br/>
 	<a href="https://www.python.org/downloads/"><img src="https://img.shields.io/pypi/pyversions/familiars-ai" alt="Supported python versions"></a>
-	<a href="https://github.com/IgorNk500/familiars"><img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="Github repo"></a>
+	<a href="https://github.com/IgorNk500/familiars"><img src="https://img.shields.io/badge/github-repo-blue?logo=github" alt="Github repository"></a>
 
 </div>
 
